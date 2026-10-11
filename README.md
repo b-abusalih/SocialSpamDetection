@@ -1,6 +1,6 @@
 # SocialSpamDetection
 
-This is a repository for the dataset used in the paper entitiled "An Intelligent System for Multi-topic Social Spam Detection in Microblogging"
+This is a repository for the dataset used in the paper entitled "An Intelligent System for Multi-topic Social Spam Detection in Microblogging"
 
 The paper can be cited as:
 
