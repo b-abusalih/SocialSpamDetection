@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: Please cite the journal article below and record the repository commit you used.
+type: dataset
+title: Social spam detection | Numerical features and binary labels
+authors:
+- family-names: Abu-Salih
+  given-names: Bilal
+url: https://github.com/b-abusalih/SocialSpamDetection
+keywords:
+- spam-detection
+- microblogging
+- social-media-analysis
+- machine-learning
+- classification
+- dataset
+preferred-citation:
+  type: article
+  title: An intelligent system for multi-topic social spam detection in microblogging
+  authors:
+  - family-names: Abu-Salih
+    given-names: Bilal
+  - family-names: Al Qudah
+    given-names: Dana
+  - family-names: Al-Hassan
+    given-names: Malak
+  - family-names: Ghafari
+    given-names: Seyed Mohssen
+  - family-names: Issa
+    given-names: Tomayess
+  - family-names: Aljarah
+    given-names: Ibrahim
+  - family-names: Beheshti
+    given-names: Amin
+  - family-names: Alqahtani
+    given-names: Sulaiman
+  journal: Journal of Information Science
+  year: 2024
+  volume: 50
+  issue: 6
+  start: 1471
+  end: 1498
+  doi: 10.1177/01655515221124062
+  url: https://doi.org/10.1177/01655515221124062
