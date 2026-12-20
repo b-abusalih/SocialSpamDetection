@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="274" viewBox="0 0 1000 274" role="img" aria-labelledby="title desc"><title id="title">Why the split matters</title><desc id="desc">3,995 observations in file order</desc><g font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect x="0" y="0" width="1000" height="274" rx="14" fill="#F5F9FB"/>
+<rect x="0" y="0" width="9" height="274" rx="0" fill="#007970"/>
+<text x="36" y="45" fill="#142F46" font-size="29" font-weight="700" text-anchor="start">Why the split matters</text>
+<text x="966" y="44" fill="#38576E" font-size="18" font-weight="400" text-anchor="end">3,995 observations in file order</text>
+<path d="M36 66 L966 66" fill="none" stroke="#DCE6EC" stroke-width="2"/>
+<text x="36" y="112" fill="#142F46" font-size="22" font-weight="700" text-anchor="start">Entire file</text>
+<rect x="280" y="87" width="425.8092615769712" height="36" rx="0" fill="#2E5FA3"/>
+<text x="492.90463078848563" y="112" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Label 0   ·   2,487</text>
+<rect x="705.8092615769713" y="87" width="258.1907384230288" height="36" rx="0" fill="#007970"/>
+<text x="834.9046307884856" y="112" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Label 1   ·   1,508</text>
+<text x="36" y="165" fill="#142F46" font-size="22" font-weight="700" text-anchor="start">Last 20% of rows</text>
+<rect x="280" y="140" width="684.0" height="36" rx="0" fill="#007970"/>
+<text x="622.0" y="165" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Label 1   ·   799</text>
+<text x="36" y="218" fill="#142F46" font-size="22" font-weight="700" text-anchor="start">Stratified test set</text>
+<rect x="280" y="193" width="425.46683354192743" height="36" rx="0" fill="#2E5FA3"/>
+<text x="492.7334167709637" y="218" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Label 0   ·   497</text>
+<rect x="705.4668335419274" y="193" width="258.53316645807257" height="36" rx="0" fill="#007970"/>
+<text x="834.7334167709637" y="218" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle">Label 1   ·   302</text>
+<text x="36" y="255" fill="#38576E" font-size="18" font-weight="400" text-anchor="start">Each bar shows proportions within its row. Both test sets contain 799 observations.</text>
+</g></svg>
